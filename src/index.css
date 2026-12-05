@@ -1,3 +1,4 @@
+
 * {
   box-sizing: border-box;
 }
@@ -7,5 +8,7 @@ body {
   min-width: 320px;
   min-height: 100vh;
   font-family: Arial, sans-serif;
-  background: #f4f4f8;
+  background:
+    radial-gradient(ellipse at top left, #eeebfc 0%, transparent 42%),
+    #f6f5fa;
 }
